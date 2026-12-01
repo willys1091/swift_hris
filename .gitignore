@@ -1,0 +1,12 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.backup-*
+# Firebase config (jangan masuk repo publik)
+GoogleService-Info.plist

@@ -6,9 +6,49 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D9A1F00D000000000000000D /* HrisWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D9A1F0050000000000000005 /* HrisWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D9A1F1000000000000000003 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = D9A1F1000000000000000002 /* FirebaseMessaging */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D9A1F00B000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B7C73E42FF518F8001D0566 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9A1F0010000000000000001;
+			remoteInfo = HrisWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D9A1F00C000000000000000C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D9A1F00D000000000000000D /* HrisWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		1B7C73EC2FF518F8001D0566 /* hris.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = hris.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9A1F0050000000000000005 /* HrisWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HrisWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D9A1F00F000000000000000F /* Exceptions for "HrisWidget" folder in "HrisWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D9A1F0010000000000000001 /* HrisWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1B7C73EE2FF518F8001D0566 /* hris */ = {
@@ -16,10 +56,31 @@
 			path = hris;
 			sourceTree = "<group>";
 		};
+		D9A1F0060000000000000006 /* HrisWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D9A1F00F000000000000000F /* Exceptions for "HrisWidget" folder in "HrisWidget" target */,
+			);
+			path = HrisWidget;
+			sourceTree = "<group>";
+		};
+		D9A1F00E000000000000000E /* HrisShared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HrisShared;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		1B7C73E92FF518F8001D0566 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9A1F1000000000000000003 /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9A1F0030000000000000003 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +94,8 @@
 			isa = PBXGroup;
 			children = (
 				1B7C73EE2FF518F8001D0566 /* hris */,
+				D9A1F00E000000000000000E /* HrisShared */,
+				D9A1F0060000000000000006 /* HrisWidget */,
 				1B7C73ED2FF518F8001D0566 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +104,7 @@
 			isa = PBXGroup;
 			children = (
 				1B7C73EC2FF518F8001D0566 /* hris.app */,
+				D9A1F0050000000000000005 /* HrisWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,20 +119,47 @@
 				1B7C73E82FF518F8001D0566 /* Sources */,
 				1B7C73E92FF518F8001D0566 /* Frameworks */,
 				1B7C73EA2FF518F8001D0566 /* Resources */,
+				D9A1F00C000000000000000C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D9A1F00A000000000000000A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1B7C73EE2FF518F8001D0566 /* hris */,
+				D9A1F00E000000000000000E /* HrisShared */,
+			);
+			name = hris;
+			packageProductDependencies = (
+				D9A1F1000000000000000002 /* FirebaseMessaging */,
+			);
+			productName = hris;
+			productReference = 1B7C73EC2FF518F8001D0566 /* hris.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D9A1F0010000000000000001 /* HrisWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9A1F0070000000000000007 /* Build configuration list for PBXNativeTarget "HrisWidget" */;
+			buildPhases = (
+				D9A1F0020000000000000002 /* Sources */,
+				D9A1F0030000000000000003 /* Frameworks */,
+				D9A1F0040000000000000004 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1B7C73EE2FF518F8001D0566 /* hris */,
+				D9A1F0060000000000000006 /* HrisWidget */,
+				D9A1F00E000000000000000E /* HrisShared */,
 			);
-			name = hris;
+			name = HrisWidget;
 			packageProductDependencies = (
 			);
-			productName = hris;
-			productReference = 1B7C73EC2FF518F8001D0566 /* hris.app */;
-			productType = "com.apple.product-type.application";
+			productName = HrisWidget;
+			productReference = D9A1F0050000000000000005 /* HrisWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -78,9 +169,12 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2650;
-				LastUpgradeCheck = 2650;
+				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					1B7C73EB2FF518F8001D0566 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D9A1F0010000000000000001 = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
@@ -94,18 +188,29 @@
 			);
 			mainGroup = 1B7C73E32FF518F8001D0566;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D9A1F1000000000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1B7C73ED2FF518F8001D0566 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				1B7C73EB2FF518F8001D0566 /* hris */,
+				D9A1F0010000000000000001 /* HrisWidget */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		1B7C73EA2FF518F8001D0566 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9A1F0040000000000000004 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +227,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D9A1F0020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D9A1F00A000000000000000A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D9A1F0010000000000000001 /* HrisWidget */;
+			targetProxy = D9A1F00B000000000000000B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1B7C73F52FF518FA001D0566 /* Debug */ = {
@@ -177,12 +297,13 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -234,11 +355,12 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -249,10 +371,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_ENTITLEMENTS = hris/hris.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 15;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 84BV228X25;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AGLIFT HRIS";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kamera digunakan untuk mengambil swafoto saat absensi. / Camera is used to take attendance selfies.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Lokasi digunakan untuk memverifikasi posisi Anda saat absensi. / Location is used to verify your position during attendance.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Galeri foto digunakan untuk memilih lampiran pengajuan. / Photo library is used to attach files to requests.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -262,9 +393,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.hris;
+				MARKETING_VERSION = 1.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aglift.hris;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "HRIS AGLIFT Distribution";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -280,10 +413,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_ENTITLEMENTS = hris/hris.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 15;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 84BV228X25;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AGLIFT HRIS";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kamera digunakan untuk mengambil swafoto saat absensi. / Camera is used to take attendance selfies.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Lokasi digunakan untuk memverifikasi posisi Anda saat absensi. / Location is used to verify your position during attendance.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Galeri foto digunakan untuk memilih lampiran pengajuan. / Photo library is used to attach files to requests.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -293,14 +435,78 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.hris;
+				MARKETING_VERSION = 1.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aglift.hris;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "HRIS AGLIFT Distribution";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D9A1F0080000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HrisWidget/HrisWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = 84BV228X25;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 84BV228X25;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HrisWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AGLIFT HRIS";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aglift.hris.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "HRIS AGLIFT Widget Distribution";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "HRIS AGLIFT Widget Distribution";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D9A1F0090000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HrisWidget/HrisWidget.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 7;
+				DEVELOPMENT_TEAM = 84BV228X25;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 84BV228X25;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HrisWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AGLIFT HRIS";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.aglift.hris.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "HRIS AGLIFT Widget Distribution";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "HRIS AGLIFT Widget Distribution";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -327,7 +533,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		D9A1F0070000000000000007 /* Build configuration list for PBXNativeTarget "HrisWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9A1F0080000000000000008 /* Debug */,
+				D9A1F0090000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D9A1F1000000000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.17.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D9A1F1000000000000000002 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D9A1F1000000000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1B7C73E42FF518F8001D0566 /* Project object */;
 }
